@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  /* Variables Semánticas: Se cambian fácilmente para cada cliente */
+  --color-primary-main: #d4af37;     /* Antes era gold-500 */
+  --color-primary-light: #ecc94b;    /* Antes era gold-400 */
+  --color-primary-dark: #b7952e;     /* Antes era gold-600 */
+  
+  --color-secondary-main: #111827;   /* El negro/gris oscuro corporativo */
+  --color-secondary-light: #374151;  /* gray-700 para textos secundarios */
+  
+  --color-accent: #ef4444;           /* Rojo para destacar alertas (ej. ProblemSection) */
+}
+
+/* 
+  Reset básico y utilidades personalizadas 
+  Todo el CSS de Vite fue eliminado para mantener la arquitectura limpia.
+*/
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
